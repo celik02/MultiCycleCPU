@@ -1,0 +1,119 @@
+# ── Quartus build output ─────────────────────────────────────────────────────
+db/
+incremental_db/
+output_files/
+
+# Compiled database and intermediate files
+*.rdb
+*.cdb
+*.hdb
+*.qdb
+*.qpg
+*.qtl
+*.ammdb
+*.bpm
+*.dfp
+*.dpi
+*.idb
+*.kpt
+*.logdb
+*.rcfdb
+*.nvd
+*.hif
+*.lpc.rdb
+*.lpc.txt
+*.lpc.html
+*.cbx.xml
+*.sci
+*.cnf.cdb
+*.cnf.hdb
+*.ae.hdb
+*.hier_info
+*.db_info
+*.smart_action.txt
+*.tis_db_list.ddb
+*.tiscmp.*.ddb
+*.vpr.ammdb
+*.sgate*.nvd
+*.rtlv*.cdb
+*.rtlv.hdb
+*.map_bb.*
+*.partition_pins.json
+*.root_partition.*.cdb
+*.root_partition.*.hdb
+*.routing.rdb
+*.reg_db.cdb
+
+# Reports, logs, and summaries
+*.rpt
+*.smsg
+*.summary
+*.qmsg
+*.fit.rpt
+*.map.rpt
+*.sta.rpt
+*.eda.rpt
+*.asm.rpt
+*.flow.rpt
+*.htm
+*.lpc.html
+*.npp.qmsg
+
+# Bitstream and programmer files
+*.done
+*.sof
+*.pof
+*.jdi
+*.asm.rdb
+*.sld
+*.pin
+
+# Waveform files (Quartus Simulator / ModelSim — binary, not source)
+*.vwf
+*.vwf.vt
+*.wlf
+
+# Quartus workspace and auto-generated config
+*.qws
+*_assignment_defaults.qdf
+*_nativelink_simulation.rpt
+
+# Auto-generated block symbol and instantiation files
+*.bsf
+*_inst.v
+
+# Backup files (all variants: .bak, .bak1, .bak2, ...)
+*.bak
+*.bak[0-9]
+*.bak[0-9][0-9]
+
+# ── Simulation output ─────────────────────────────────────────────────────────
+simulation/
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Root-level course materials and binaries ──────────────────────────────────
+*.pdf
+*.zip
+*.rar
+*.docx
+*.mp4
+*.png
+*.jpg
+
+# Extra directories at root level
+lab1_master/
+laboratory_practice/
+laboratory_test/
+test/
+EE446-Computer-Architecture-II-main/
+
+# ── LAB1 project files (contain student ID in filename) ───────────────────────
+LAB1/EE446_EXP1_2307320.qpf
+LAB1/EE446_EXP1_2307320.qsf
+
+# ── Scratch notes ──────────────────────────────────────────────────────────────
+LAB1/Text3.txt
+LAB3/README_ABOUT_WAVEFORM.txt

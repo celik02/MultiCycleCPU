@@ -1,0 +1,1481 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 2020  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+*/
+(header "graphic" (version "1.4"))
+(pin
+	(input)
+	(rect -32 80 136 96)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "CLK" (rect 5 0 26 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 712 -224 880 -208)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "RegSrc" (rect 5 0 41 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 1928 -80 2104 -64)
+	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
+	(text "ALUControl[2..0]" (rect 5 0 87 12)(font "Arial" ))
+	(pt 176 8)
+	(drawing
+		(line (pt 92 12)(pt 117 12))
+		(line (pt 92 4)(pt 117 4))
+		(line (pt 121 8)(pt 176 8))
+		(line (pt 92 12)(pt 92 4))
+		(line (pt 117 4)(pt 121 8))
+		(line (pt 117 12)(pt 121 8))
+	)
+	(text "VCC" (rect 136 7 156 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 2728 -16 2896 0)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "MemToReg" (rect 5 0 60 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 1112 -112 1280 -96)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "WE3_reg" (rect 5 0 50 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 2144 -168 2312 -152)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "WE_dataMem" (rect 5 0 74 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 1784 72 1952 88)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "ALUSrcB" (rect 5 0 50 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 1432 -160 1600 -144)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "ALUSrcA" (rect 5 0 52 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(output)
+	(rect 2544 304 2720 320)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "ZFlag" (rect 90 0 118 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 1472 -104 1648 -88)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "RD1[31..0]" (rect 90 0 144 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 488 248 664 264)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "PC_[31..0]" (rect 90 0 143 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 624 552 800 568)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "pc4_[31..0]" (rect 90 0 145 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 744 -56 943 -40)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "instruction_out[31..0]" (rect 90 0 193 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 2504 152 2680 168)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "Aluresult[31..0]" (rect 90 0 164 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(pin
+	(output)
+	(rect 2728 -72 2904 -56)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "DataOut[31..0]" (rect 90 0 163 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(symbol
+	(rect 184 72 360 184)
+	(text "reg_w_sync_reset" (rect 5 0 94 12)(font "Arial" ))
+	(text "PC" (rect 8 96 22 113)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 14 12)(font "Arial" ))
+		(text "clk" (rect 21 27 35 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "rst" (rect 0 0 12 12)(font "Arial" ))
+		(text "rst" (rect 21 43 33 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "in[N-1..0]" (rect 0 0 46 12)(font "Arial" ))
+		(text "in[N-1..0]" (rect 21 59 67 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 176 32)
+		(output)
+		(text "out[N-1..0]" (rect 0 0 53 12)(font "Arial" ))
+		(text "out[N-1..0]" (rect 111 27 164 39)(font "Arial" ))
+		(line (pt 176 32)(pt 160 32)(line_width 3))
+	)
+	(parameter
+		"N"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 160 96))
+	)
+	(annotation_block (parameter)(rect 192 32 361 70))
+)
+(symbol
+	(rect 464 72 696 152)
+	(text "instruction_memory" (rect 5 0 102 12)(font "Arial" ))
+	(text "inst6" (rect 8 64 30 81)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "address[W-1..0]" (rect 0 0 79 12)(font "Arial" ))
+		(text "address[W-1..0]" (rect 21 27 100 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 232 32)
+		(output)
+		(text "data_out[W-1..0]" (rect 0 0 82 12)(font "Arial" ))
+		(text "data_out[W-1..0]" (rect 142 27 224 39)(font "Arial" ))
+		(line (pt 232 32)(pt 216 32)(line_width 3))
+	)
+	(parameter
+		"W"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 216 64))
+	)
+	(annotation_block (parameter)(rect 496 32 672 72))
+)
+(symbol
+	(rect 2504 -8 2688 104)
+	(text "data_memory" (rect 5 0 73 12)(font "Arial" ))
+	(text "inst9" (rect 8 96 30 113)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "A[31..0]" (rect 0 0 38 12)(font "Arial" ))
+		(text "A[31..0]" (rect 21 27 59 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "WD[31..0]" (rect 0 0 50 12)(font "Arial" ))
+		(text "WD[31..0]" (rect 21 43 71 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "WE" (rect 0 0 17 12)(font "Arial" ))
+		(text "WE" (rect 21 59 38 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "CLK" (rect 0 0 21 12)(font "Arial" ))
+		(text "CLK" (rect 21 75 42 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80))
+	)
+	(port
+		(pt 184 32)
+		(output)
+		(text "RD[31..0]" (rect 0 0 48 12)(font "Arial" ))
+		(text "RD[31..0]" (rect 123 27 171 39)(font "Arial" ))
+		(line (pt 184 32)(pt 168 32)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 168 96))
+	)
+)
+(symbol
+	(rect 2144 -8 2320 136)
+	(text "ALU" (rect 5 0 26 12)(font "Arial" ))
+	(text "ALU1" (rect 8 128 33 145)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "A[W-1..0]" (rect 0 0 47 12)(font "Arial" ))
+		(text "A[W-1..0]" (rect 21 27 68 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "B[W-1..0]" (rect 0 0 47 12)(font "Arial" ))
+		(text "B[W-1..0]" (rect 21 43 68 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "I[2..0]" (rect 0 0 29 12)(font "Arial" ))
+		(text "I[2..0]" (rect 21 59 50 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 176 32)
+		(output)
+		(text "F[W-1..0]" (rect 0 0 47 12)(font "Arial" ))
+		(text "F[W-1..0]" (rect 116 27 163 39)(font "Arial" ))
+		(line (pt 176 32)(pt 160 32)(line_width 3))
+	)
+	(port
+		(pt 176 48)
+		(output)
+		(text "C_out" (rect 0 0 29 12)(font "Arial" ))
+		(text "C_out" (rect 131 43 160 55)(font "Arial" ))
+		(line (pt 176 48)(pt 160 48))
+	)
+	(port
+		(pt 176 64)
+		(output)
+		(text "OVF" (rect 0 0 22 12)(font "Arial" ))
+		(text "OVF" (rect 137 59 159 71)(font "Arial" ))
+		(line (pt 176 64)(pt 160 64))
+	)
+	(port
+		(pt 176 80)
+		(output)
+		(text "Z" (rect 0 0 7 12)(font "Arial" ))
+		(text "Z" (rect 150 75 157 87)(font "Arial" ))
+		(line (pt 176 80)(pt 160 80))
+	)
+	(port
+		(pt 176 96)
+		(output)
+		(text "N" (rect 0 0 8 12)(font "Arial" ))
+		(text "N" (rect 149 91 157 103)(font "Arial" ))
+		(line (pt 176 96)(pt 160 96))
+	)
+	(parameter
+		"W"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 160 128))
+	)
+	(annotation_block (parameter)(rect 2144 -48 2313 -10))
+)
+(symbol
+	(rect 1176 24 1416 248)
+	(text "regFile16" (rect 13 8 57 20)(font "Arial" ))
+	(text "inst11" (rect 16 168 44 185)(font "Intel Clear" ))
+	(port
+		(pt 0 40)
+		(input)
+		(text "A1[3..0]" (rect 0 8 38 20)(font "Arial" ))
+		(text "A1[3..0]" (rect 21 35 59 47)(font "Arial" ))
+		(line (pt 0 40)(pt 16 40)(line_width 3))
+	)
+	(port
+		(pt 0 56)
+		(input)
+		(text "A2[3..0]" (rect 0 8 38 20)(font "Arial" ))
+		(text "A2[3..0]" (rect 21 51 59 63)(font "Arial" ))
+		(line (pt 0 56)(pt 16 56)(line_width 3))
+	)
+	(port
+		(pt 0 72)
+		(input)
+		(text "A3[3..0]" (rect 0 8 38 20)(font "Arial" ))
+		(text "A3[3..0]" (rect 21 67 59 79)(font "Arial" ))
+		(line (pt 0 72)(pt 16 72)(line_width 3))
+	)
+	(port
+		(pt 0 88)
+		(input)
+		(text "WD3[31..0]" (rect 0 8 56 20)(font "Arial" ))
+		(text "WD3[31..0]" (rect 21 83 77 95)(font "Arial" ))
+		(line (pt 0 88)(pt 16 88)(line_width 3))
+	)
+	(port
+		(pt 152 0)
+		(input)
+		(text "WE3" (rect 0 8 23 20)(font "Arial" ))
+		(text "WE3" (rect 144 25 156 48)(font "Arial" )(vertical))
+		(line (pt 152 0)(pt 152 17))
+	)
+	(port
+		(pt 0 120)
+		(input)
+		(text "R15[31..0]" (rect 0 8 51 20)(font "Arial" ))
+		(text "R15[31..0]" (rect 21 115 72 127)(font "Arial" ))
+		(line (pt 0 120)(pt 16 120)(line_width 3))
+	)
+	(port
+		(pt 96 0)
+		(input)
+		(text "CLK" (rect 0 8 21 20)(font "Arial" ))
+		(text "CLK" (rect 88 25 100 46)(font "Arial" )(vertical))
+		(line (pt 96 0)(pt 96 17))
+	)
+	(port
+		(pt 240 40)
+		(output)
+		(text "RD1[31..0]" (rect 48 8 102 20)(font "Arial" ))
+		(text "RD1[31..0]" (rect 174 35 228 47)(font "Arial" ))
+		(line (pt 240 40)(pt 224 40)(line_width 3))
+	)
+	(port
+		(pt 240 56)
+		(output)
+		(text "RD2[31..0]" (rect 48 8 102 20)(font "Arial" ))
+		(text "RD2[31..0]" (rect 174 51 228 63)(font "Arial" ))
+		(line (pt 240 56)(pt 224 56)(line_width 3))
+	)
+	(parameter
+		"W"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 224 208))
+	)
+	(annotation_block (parameter)(rect 1224 248 1400 288))
+)
+(symbol
+	(rect 880 72 1064 184)
+	(text "mux_2x1" (rect 5 0 49 12)(font "Arial" ))
+	(text "inst13" (rect 8 96 36 113)(font "Intel Clear" ))
+	(port
+		(pt 0 48)
+		(input)
+		(text "in0[N-1..0]" (rect 0 0 51 12)(font "Arial" ))
+		(text "in0[N-1..0]" (rect 21 43 72 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "in1[N-1..0]" (rect 0 0 51 12)(font "Arial" ))
+		(text "in1[N-1..0]" (rect 21 59 72 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 96 0)
+		(input)
+		(text "sel" (rect 0 0 14 12)(font "Arial" ))
+		(text "sel" (rect 88 25 100 39)(font "Arial" )(vertical))
+		(line (pt 96 0)(pt 96 16))
+	)
+	(port
+		(pt 184 56)
+		(output)
+		(text "out[N-1..0]" (rect 0 0 53 12)(font "Arial" ))
+		(text "out[N-1..0]" (rect 119 51 172 63)(font "Arial" ))
+		(line (pt 184 56)(pt 168 56)(line_width 3))
+	)
+	(parameter
+		"N"
+		"4"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 168 96))
+	)
+	(annotation_block (parameter)(rect 888 184 1057 222))
+)
+(symbol
+	(rect 896 288 1072 368)
+	(text "extender" (rect 5 0 47 12)(font "Arial" ))
+	(text "EXTEND" (rect 8 64 46 81)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "in[11..0]" (rect 0 0 40 12)(font "Arial" ))
+		(text "in[11..0]" (rect 21 27 61 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 176 32)
+		(output)
+		(text "out[W-1..0]" (rect 0 0 55 12)(font "Arial" ))
+		(text "out[W-1..0]" (rect 109 27 164 39)(font "Arial" ))
+		(line (pt 176 32)(pt 160 32)(line_width 3))
+	)
+	(parameter
+		"W"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 160 64))
+	)
+	(annotation_block (parameter)(rect 896 248 1072 288))
+)
+(symbol
+	(rect 1512 48 1544 80)
+	(text "GND" (rect 8 16 29 26)(font "Arial" (font_size 6)))
+	(text "inst" (rect 3 21 20 33)(font "Arial" )(invisible))
+	(port
+		(pt 16 0)
+		(output)
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(line (pt 16 8)(pt 16 0))
+	)
+	(drawing
+		(line (pt 8 8)(pt 16 16))
+		(line (pt 16 16)(pt 24 8))
+		(line (pt 8 8)(pt 24 8))
+	)
+)
+(symbol
+	(rect 1560 -32 1744 80)
+	(text "mux_2x1" (rect 5 0 49 12)(font "Arial" ))
+	(text "inst15" (rect 8 96 36 113)(font "Intel Clear" ))
+	(port
+		(pt 0 48)
+		(input)
+		(text "in0[N-1..0]" (rect 0 0 51 12)(font "Arial" ))
+		(text "in0[N-1..0]" (rect 21 43 72 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "in1[N-1..0]" (rect 0 0 51 12)(font "Arial" ))
+		(text "in1[N-1..0]" (rect 21 59 72 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 96 0)
+		(input)
+		(text "sel" (rect 0 0 14 12)(font "Arial" ))
+		(text "sel" (rect 88 25 100 39)(font "Arial" )(vertical))
+		(line (pt 96 0)(pt 96 16))
+	)
+	(port
+		(pt 184 56)
+		(output)
+		(text "out[N-1..0]" (rect 0 0 53 12)(font "Arial" ))
+		(text "out[N-1..0]" (rect 119 51 172 63)(font "Arial" ))
+		(line (pt 184 56)(pt 168 56)(line_width 3))
+	)
+	(parameter
+		"N"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 168 96))
+	)
+	(annotation_block (parameter)(rect 1688 -72 1857 -34))
+)
+(symbol
+	(rect 1872 112 2056 224)
+	(text "mux_2x1" (rect 5 0 49 12)(font "Arial" ))
+	(text "inst14" (rect 8 96 36 113)(font "Intel Clear" ))
+	(port
+		(pt 0 48)
+		(input)
+		(text "in0[N-1..0]" (rect 0 0 51 12)(font "Arial" ))
+		(text "in0[N-1..0]" (rect 21 43 72 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "in1[N-1..0]" (rect 0 0 51 12)(font "Arial" ))
+		(text "in1[N-1..0]" (rect 21 59 72 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 96 0)
+		(input)
+		(text "sel" (rect 0 0 14 12)(font "Arial" ))
+		(text "sel" (rect 88 25 100 39)(font "Arial" )(vertical))
+		(line (pt 96 0)(pt 96 16))
+	)
+	(port
+		(pt 184 56)
+		(output)
+		(text "out[N-1..0]" (rect 0 0 53 12)(font "Arial" ))
+		(text "out[N-1..0]" (rect 119 51 172 63)(font "Arial" ))
+		(line (pt 184 56)(pt 168 56)(line_width 3))
+	)
+	(parameter
+		"N"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 168 96))
+	)
+	(annotation_block (parameter)(rect 1880 224 2049 262))
+)
+(symbol
+	(rect 1536 128 1720 240)
+	(text "shifter" (rect 5 0 36 12)(font "Arial" ))
+	(text "shifter1" (rect 8 96 43 113)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "in[31..0]" (rect 0 0 40 12)(font "Arial" ))
+		(text "in[31..0]" (rect 21 27 61 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "SH[1..0]" (rect 0 0 41 12)(font "Arial" ))
+		(text "SH[1..0]" (rect 21 43 62 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "sham5[4..0]" (rect 0 0 59 12)(font "Arial" ))
+		(text "sham5[4..0]" (rect 21 59 80 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 184 32)
+		(output)
+		(text "out[31..0]" (rect 0 0 47 12)(font "Arial" ))
+		(text "out[31..0]" (rect 124 27 171 39)(font "Arial" ))
+		(line (pt 184 32)(pt 168 32)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 168 96))
+	)
+)
+(symbol
+	(rect 2728 216 2840 400)
+	(text "mux_2x1" (rect 100 5 112 49)(font "Arial" )(vertical))
+	(text "inst_mux12" (rect 5 7 17 63)(font "Arial" )(vertical))
+	(port
+		(pt 64 0)
+		(input)
+		(text "in0[N-1..0]" (rect 0 0 51 12)(font "Arial" ))
+		(text "in0[N-1..0]" (rect 57 21 69 72)(font "Arial" )(vertical))
+		(line (pt 64 0)(pt 64 16)(line_width 3))
+	)
+	(port
+		(pt 48 0)
+		(input)
+		(text "in1[N-1..0]" (rect 0 0 51 12)(font "Arial" ))
+		(text "in1[N-1..0]" (rect 41 21 53 72)(font "Arial" )(vertical))
+		(line (pt 48 0)(pt 48 16)(line_width 3))
+	)
+	(port
+		(pt 112 96)
+		(input)
+		(text "sel" (rect 0 0 14 12)(font "Arial" ))
+		(text "sel" (rect 73 88 87 100)(font "Arial" ))
+		(line (pt 112 96)(pt 96 96))
+	)
+	(port
+		(pt 56 184)
+		(output)
+		(text "out[N-1..0]" (rect 0 0 53 12)(font "Arial" ))
+		(text "out[N-1..0]" (rect 49 119 61 172)(font "Arial" )(vertical))
+		(line (pt 56 184)(pt 56 168)(line_width 3))
+	)
+	(parameter
+		"N"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 96 168))
+	)
+	(rotate270)
+	(annotation_block (parameter)(rect 2840 360 3009 398))
+)
+(symbol
+	(rect 2248 336 2280 368)
+	(text "GND" (rect 8 16 29 26)(font "Arial" (font_size 6)))
+	(text "inst18" (rect 3 21 31 38)(font "Intel Clear" )(invisible))
+	(port
+		(pt 16 0)
+		(output)
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(line (pt 16 8)(pt 16 0))
+	)
+	(drawing
+		(line (pt 8 8)(pt 16 16))
+		(line (pt 16 16)(pt 24 8))
+		(line (pt 8 8)(pt 24 8))
+	)
+)
+(symbol
+	(rect 2296 256 2328 272)
+	(text "VCC" (rect 7 0 27 10)(font "Arial" (font_size 6)))
+	(text "inst19" (rect 3 5 31 22)(font "Intel Clear" )(invisible))
+	(port
+		(pt 16 16)
+		(output)
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(line (pt 16 16)(pt 16 8))
+	)
+	(drawing
+		(line (pt 8 8)(pt 24 8))
+	)
+)
+(symbol
+	(rect 2360 280 2536 392)
+	(text "reg_w_rst_en" (rect 5 0 69 12)(font "Arial" ))
+	(text "inst17_ZFLAG" (rect 8 96 74 113)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 14 12)(font "Arial" ))
+		(text "clk" (rect 21 27 35 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "rst" (rect 0 0 12 12)(font "Arial" ))
+		(text "rst" (rect 21 43 33 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "en" (rect 0 0 11 12)(font "Arial" ))
+		(text "en" (rect 21 59 32 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "in[N-1..0]" (rect 0 0 46 12)(font "Arial" ))
+		(text "in[N-1..0]" (rect 21 75 67 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 3))
+	)
+	(port
+		(pt 176 32)
+		(output)
+		(text "out[N-1..0]" (rect 0 0 53 12)(font "Arial" ))
+		(text "out[N-1..0]" (rect 111 27 164 39)(font "Arial" ))
+		(line (pt 176 32)(pt 160 32)(line_width 3))
+	)
+	(parameter
+		"N"
+		"1"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 160 96))
+	)
+	(annotation_block (parameter)(rect 2360 240 2529 278))
+)
+(symbol
+	(rect 408 392 592 472)
+	(text "add4" (rect 5 0 28 12)(font "Arial" ))
+	(text "inst123" (rect 8 64 42 81)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "in1[W-1..0]" (rect 0 0 54 12)(font "Arial" ))
+		(text "in1[W-1..0]" (rect 21 27 75 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 184 32)
+		(output)
+		(text "out[W-1..0]" (rect 0 0 55 12)(font "Arial" ))
+		(text "out[W-1..0]" (rect 117 27 172 39)(font "Arial" ))
+		(line (pt 184 32)(pt 168 32)(line_width 3))
+	)
+	(parameter
+		"W"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 168 64))
+	)
+	(annotation_block (parameter)(rect 424 352 600 392))
+)
+(symbol
+	(rect 720 408 904 488)
+	(text "add4" (rect 5 0 28 12)(font "Arial" ))
+	(text "inst223" (rect 8 64 42 81)(font "Intel Clear" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "in1[W-1..0]" (rect 0 0 54 12)(font "Arial" ))
+		(text "in1[W-1..0]" (rect 21 27 75 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 184 32)
+		(output)
+		(text "out[W-1..0]" (rect 0 0 55 12)(font "Arial" ))
+		(text "out[W-1..0]" (rect 117 27 172 39)(font "Arial" ))
+		(line (pt 184 32)(pt 168 32)(line_width 3))
+	)
+	(parameter
+		"W"
+		"32"
+		""
+		(type "PARAMETER_SIGNED_DEC")	)
+	(drawing
+		(rectangle (rect 16 16 168 64))
+	)
+	(annotation_block (parameter)(rect 720 488 896 528))
+)
+(symbol
+	(rect 64 168 96 200)
+	(text "GND" (rect 8 16 29 26)(font "Arial" (font_size 6)))
+	(text "inst2" (rect 3 21 25 38)(font "Intel Clear" )(invisible))
+	(port
+		(pt 16 0)
+		(output)
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(line (pt 16 8)(pt 16 0))
+	)
+	(drawing
+		(line (pt 8 8)(pt 16 16))
+		(line (pt 16 16)(pt 24 8))
+		(line (pt 8 8)(pt 24 8))
+	)
+)
+(connector
+	(text "instruction[19..16]" (rect 818 48 901 65)(font "Intel Clear" ))
+	(pt 784 64)
+	(pt 1176 64)
+	(bus)
+)
+(connector
+	(pt 784 -8)
+	(pt 784 64)
+	(bus)
+)
+(connector
+	(pt 784 120)
+	(pt 784 136)
+	(bus)
+)
+(connector
+	(text "instruction[3..0]" (rect 794 104 865 121)(font "Intel Clear" ))
+	(pt 880 120)
+	(pt 784 120)
+	(bus)
+)
+(connector
+	(pt 1088 80)
+	(pt 1088 128)
+	(bus)
+)
+(connector
+	(pt 1176 80)
+	(pt 1088 80)
+	(bus)
+)
+(connector
+	(pt 1088 128)
+	(pt 1064 128)
+	(bus)
+)
+(connector
+	(pt 1176 96)
+	(pt 1112 96)
+	(bus)
+)
+(connector
+	(text "instruction[15..12]" (rect 794 120 877 137)(font "Intel Clear" ))
+	(pt 784 136)
+	(pt 880 136)
+	(bus)
+)
+(connector
+	(pt 1112 96)
+	(pt 1112 0)
+	(bus)
+)
+(connector
+	(text "instruction[15..12]" (rect 1056 -16 1139 1)(font "Intel Clear" ))
+	(pt 1112 0)
+	(pt 1056 0)
+	(bus)
+)
+(connector
+	(pt 1176 112)
+	(pt 1144 112)
+	(bus)
+)
+(connector
+	(pt 976 72)
+	(pt 976 -216)
+)
+(connector
+	(pt 976 -216)
+	(pt 880 -216)
+)
+(connector
+	(pt 1560 32)
+	(pt 1528 32)
+	(bus)
+)
+(connector
+	(pt 1528 32)
+	(pt 1528 48)
+	(bus)
+)
+(connector
+	(pt 1416 64)
+	(pt 1456 64)
+	(bus)
+)
+(connector
+	(pt 1560 16)
+	(pt 1456 16)
+	(bus)
+)
+(connector
+	(pt 1968 112)
+	(pt 1968 80)
+)
+(connector
+	(pt 1968 80)
+	(pt 1952 80)
+)
+(connector
+	(pt 1744 24)
+	(pt 2144 24)
+	(bus)
+)
+(connector
+	(pt 2056 168)
+	(pt 2080 168)
+	(bus)
+)
+(connector
+	(pt 2144 40)
+	(pt 2080 40)
+	(bus)
+)
+(connector
+	(pt 2080 168)
+	(pt 2080 40)
+	(bus)
+)
+(connector
+	(text "extended_imm[31..0]" (rect 1760 160 1860 177)(font "Intel Clear" ))
+	(pt 1872 176)
+	(pt 1760 176)
+	(bus)
+)
+(connector
+	(text "rd2[31..0]" (rect 1426 64 1470 81)(font "Intel Clear" ))
+	(pt 1416 80)
+	(pt 1456 80)
+	(bus)
+)
+(connector
+	(text "rd2[31..0]" (rect 2450 24 2494 41)(font "Intel Clear" ))
+	(pt 2504 40)
+	(pt 2440 40)
+	(bus)
+)
+(connector
+	(pt 2144 56)
+	(pt 2104 56)
+	(bus)
+)
+(connector
+	(pt 2104 56)
+	(pt 2104 -72)
+	(bus)
+)
+(connector
+	(pt 2504 56)
+	(pt 2408 56)
+)
+(connector
+	(pt 2408 56)
+	(pt 2408 -160)
+)
+(connector
+	(pt 2408 -160)
+	(pt 2312 -160)
+)
+(connector
+	(text "clk" (rect 2442 56 2456 73)(font "Intel Clear" ))
+	(pt 2504 72)
+	(pt 2432 72)
+)
+(connector
+	(pt 1272 24)
+	(pt 1272 -8)
+)
+(connector
+	(text "clk" (rect 1250 -24 1264 -7)(font "Intel Clear" ))
+	(pt 1272 -8)
+	(pt 1240 -8)
+)
+(connector
+	(pt 1328 24)
+	(pt 1328 -104)
+)
+(connector
+	(pt 1328 -104)
+	(pt 1280 -104)
+)
+(connector
+	(pt 2776 24)
+	(pt 2776 216)
+	(bus)
+)
+(connector
+	(pt 2792 216)
+	(pt 2792 192)
+	(bus)
+)
+(connector
+	(pt 2392 192)
+	(pt 2792 192)
+	(bus)
+)
+(connector
+	(pt 2504 24)
+	(pt 2392 24)
+	(bus)
+)
+(connector
+	(pt 2392 24)
+	(pt 2320 24)
+	(bus)
+)
+(connector
+	(pt 2840 312)
+	(pt 2912 312)
+)
+(connector
+	(pt 2912 -8)
+	(pt 2912 312)
+)
+(connector
+	(pt 2896 -8)
+	(pt 2912 -8)
+)
+(connector
+	(pt 2784 400)
+	(pt 2784 424)
+	(bus)
+)
+(connector
+	(text "result[31..0]" (rect 2642 408 2698 425)(font "Intel Clear" ))
+	(pt 2784 424)
+	(pt 2632 424)
+	(bus)
+)
+(connector
+	(pt 1656 -32)
+	(pt 1656 -152)
+)
+(connector
+	(pt 1656 -152)
+	(pt 1600 -152)
+)
+(connector
+	(pt 784 64)
+	(pt 784 104)
+	(bus)
+)
+(connector
+	(pt 784 104)
+	(pt 784 120)
+	(bus)
+)
+(connector
+	(pt 408 424)
+	(pt 400 424)
+	(bus)
+)
+(connector
+	(pt 592 424)
+	(pt 616 424)
+	(bus)
+)
+(connector
+	(text "r15[31..0]" (rect 1130 128 1174 145)(font "Intel Clear" ))
+	(pt 1176 144)
+	(pt 1120 144)
+	(bus)
+)
+(connector
+	(pt 912 440)
+	(pt 904 440)
+	(bus)
+)
+(connector
+	(text "extended_imm[31..0]" (rect 1082 304 1182 321)(font "Intel Clear" ))
+	(pt 1184 320)
+	(pt 1072 320)
+	(bus)
+)
+(connector
+	(text "instruction[11..0]" (rect 794 304 871 321)(font "Intel Clear" ))
+	(pt 784 320)
+	(pt 896 320)
+	(bus)
+)
+(connector
+	(pt 1456 160)
+	(pt 1536 160)
+	(bus)
+)
+(connector
+	(pt 1456 80)
+	(pt 1456 160)
+	(bus)
+)
+(connector
+	(pt 1720 160)
+	(pt 1872 160)
+	(bus)
+)
+(connector
+	(text "instruction[11..7]" (rect 1458 176 1535 193)(font "Intel Clear" ))
+	(pt 1536 192)
+	(pt 1448 192)
+	(bus)
+)
+(connector
+	(pt 2320 72)
+	(pt 2344 72)
+)
+(connector
+	(pt 1144 112)
+	(pt 1144 -24)
+	(bus)
+)
+(connector
+	(text "result[31..0]" (rect 1050 -40 1106 -23)(font "Intel Clear" ))
+	(pt 1144 -24)
+	(pt 1040 -24)
+	(bus)
+)
+(connector
+	(pt 2344 360)
+	(pt 2344 72)
+)
+(connector
+	(pt 2344 360)
+	(pt 2360 360)
+)
+(connector
+	(text "clk" (rect 2274 296 2288 313)(font "Intel Clear" ))
+	(pt 2360 312)
+	(pt 2264 312)
+)
+(connector
+	(pt 2360 328)
+	(pt 2264 328)
+)
+(connector
+	(pt 2264 328)
+	(pt 2264 336)
+)
+(connector
+	(pt 2312 344)
+	(pt 2360 344)
+)
+(connector
+	(pt 2312 344)
+	(pt 2312 272)
+)
+(connector
+	(pt 2536 312)
+	(pt 2544 312)
+)
+(connector
+	(text "instruction[6..5]" (rect 1458 160 1529 177)(font "Intel Clear" ))
+	(pt 1536 176)
+	(pt 1448 176)
+	(bus)
+)
+(connector
+	(pt 1456 -96)
+	(pt 1456 16)
+	(bus)
+)
+(connector
+	(pt 1456 16)
+	(pt 1456 64)
+	(bus)
+)
+(connector
+	(pt 1456 -96)
+	(pt 1472 -96)
+	(bus)
+)
+(connector
+	(text "r15[31..0]" (rect 858 376 902 393)(font "Intel Clear" ))
+	(pt 912 392)
+	(pt 848 392)
+	(bus)
+)
+(connector
+	(pt 912 440)
+	(pt 912 392)
+	(bus)
+)
+(connector
+	(pt 616 424)
+	(pt 616 440)
+	(bus)
+)
+(connector
+	(pt 616 440)
+	(pt 616 520)
+	(bus)
+)
+(connector
+	(pt 616 440)
+	(pt 720 440)
+	(bus)
+)
+(connector
+	(pt 176 104)
+	(pt 176 88)
+)
+(connector
+	(pt 184 104)
+	(pt 176 104)
+)
+(connector
+	(text "clk" (rect 186 72 200 89)(font "Intel Clear" ))
+	(pt 176 88)
+	(pt 136 88)
+)
+(connector
+	(pt 360 104)
+	(pt 400 104)
+	(bus)
+)
+(connector
+	(pt 400 104)
+	(pt 464 104)
+	(bus)
+)
+(connector
+	(pt 184 136)
+	(pt 144 136)
+	(bus)
+)
+(connector
+	(pt 144 136)
+	(pt 144 520)
+	(bus)
+)
+(connector
+	(pt 400 256)
+	(pt 488 256)
+	(bus)
+)
+(connector
+	(pt 400 424)
+	(pt 400 256)
+	(bus)
+)
+(connector
+	(pt 400 256)
+	(pt 400 104)
+	(bus)
+)
+(connector
+	(pt 512 520)
+	(pt 512 560)
+	(bus)
+)
+(connector
+	(pt 144 520)
+	(pt 512 520)
+	(bus)
+)
+(connector
+	(text "pc4[31..0]" (rect 546 504 592 521)(font "Intel Clear" ))
+	(pt 512 520)
+	(pt 616 520)
+	(bus)
+)
+(connector
+	(pt 624 560)
+	(pt 512 560)
+	(bus)
+)
+(connector
+	(pt 784 136)
+	(pt 784 320)
+	(bus)
+)
+(connector
+	(pt 784 320)
+	(pt 784 352)
+	(bus)
+)
+(connector
+	(pt 184 120)
+	(pt 80 120)
+)
+(connector
+	(pt 80 120)
+	(pt 80 168)
+)
+(connector
+	(pt 736 -48)
+	(pt 744 -48)
+	(bus)
+)
+(connector
+	(pt 736 104)
+	(pt 736 -48)
+	(bus)
+)
+(connector
+	(text "instruction[31..0]" (rect 696 88 773 105)(font "Intel Clear" ))
+	(pt 696 104)
+	(pt 736 104)
+	(bus)
+)
+(connector
+	(pt 736 104)
+	(pt 784 104)
+	(bus)
+)
+(connector
+	(pt 2392 160)
+	(pt 2504 160)
+	(bus)
+)
+(connector
+	(pt 2392 24)
+	(pt 2392 160)
+	(bus)
+)
+(connector
+	(pt 2392 160)
+	(pt 2392 192)
+	(bus)
+)
+(connector
+	(pt 2728 -64)
+	(pt 2704 -64)
+	(bus)
+)
+(connector
+	(pt 2704 -64)
+	(pt 2704 24)
+	(bus)
+)
+(connector
+	(pt 2688 24)
+	(pt 2704 24)
+	(bus)
+)
+(connector
+	(text "<<__$DEF_ALIAS5697>>" (rect 2698 8 2816 25)(font "Intel Clear" )(invisible))
+	(pt 2704 24)
+	(pt 2776 24)
+	(bus)
+)
+(junction (pt 784 64))
+(junction (pt 784 136))
+(junction (pt 784 120))
+(junction (pt 2392 24))
+(junction (pt 784 104))
+(junction (pt 616 440))
+(junction (pt 784 320))
+(junction (pt 1456 16))
+(junction (pt 400 104))
+(junction (pt 400 256))
+(junction (pt 512 520))
+(junction (pt 736 104))
+(junction (pt 2392 160))
+(junction (pt 2704 24))
